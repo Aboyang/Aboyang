@@ -86,6 +86,7 @@
     <li>NTU IEEE x Jane Street Coding Challenge 2025 – 3rd Place</li>
     <li>Baringa Inter-Varsity Trading Competition 2025 – Finalist</li>
     <li>Beyond Binary Hackathon 2026</li>
+    <li>Autonomous SG 2026</li>
     <li>HacknRoll 2026</li>
     <li>SCDS TechFest 2024</li>
   </ul>
