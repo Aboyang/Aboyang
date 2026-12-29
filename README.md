@@ -11,7 +11,7 @@
         <td>Jan 2027 to Present </td>
       </tr>
       <tr>
-        <td><strong>AI Product Engineer (Contract)</strong> - Building <a href="https://dev.builder.autothought.ai">Autothought Builder</a></td>
+        <td><strong>AI Product Engineer (Contract) @ Pints AI</strong> - Building <a href="https://dev.builder.autothought.ai">Autothought Builder</a></td>
         <td>Aug 2026 to Dec 2026</td>
       </tr>
       <tr>
