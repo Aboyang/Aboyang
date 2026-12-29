@@ -8,11 +8,11 @@
     <tbody>
       <tr>
         <td><strong>Software Engineer Intern @ ShopBack</strong></td>
-        <td>Incoming</td>
+        <td>Jan 2027 to Present </td>
       </tr>
       <tr>
-        <td><strong>Tech Freelancer</strong> - Building <a href="https://dev.builder.autothought.ai">Autothought Builder</a></td>
-        <td>Aug 2026 to Present</td>
+        <td><strong>AI Product Engineer (Contract)</strong> - Building <a href="https://dev.builder.autothought.ai">Autothought Builder</a></td>
+        <td>Aug 2026 to Dec 2026</td>
       </tr>
       <tr>
         <td><strong>AI &amp; Software Engineer Intern @ Pints AI</strong> - Building agentic insurance underwriting platform</td>
